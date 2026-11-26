@@ -14,6 +14,10 @@ Systems engineer working across distributed systems and AI infrastructure. Techn
 ## Open Source Contributions
 
 <!-- OSS-CONTRIBUTIONS:START -->
+### [vllm-project](https://github.com/vllm-project)
+
+- [vllm-project/aibrix#3594](https://github.com/vllm-project/aibrix/pull/3594) — [Misc] Group gateway test files by feature
+
 ### [agentgateway](https://github.com/agentgateway)
 
 - [agentgateway/agentgateway#4079](https://github.com/agentgateway/agentgateway/pull/4079) — fix(mcp): distinguish authorization denials in logs
@@ -31,10 +35,6 @@ Systems engineer working across distributed systems and AI infrastructure. Techn
 ### [kagent-dev](https://github.com/kagent-dev)
 
 - [kagent-dev/kagent#2797](https://github.com/kagent-dev/kagent/pull/2797) — fix(helm): use kagent-tools namespace in URL
-
-### [istio](https://github.com/istio)
-
-- [istio/istio#61213](https://github.com/istio/istio/pull/61213) — fix(agentgateway): validate BackendTLS CA
 <!-- OSS-CONTRIBUTIONS:END -->
 
 [View all merged PRs](https://github.com/pulls?q=is%3Apr+author%3Ashubhamojha1+is%3Amerged+-user%3Ashubhamojha1)

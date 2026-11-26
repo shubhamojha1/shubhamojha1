@@ -1,5 +1,13 @@
 [
   {
+    "id": "vllm-project/aibrix#3594",
+    "merged_at": "2026-11-25T07:19:41Z",
+    "number": 3594,
+    "repo": "vllm-project/aibrix",
+    "title": "[Misc] Group gateway test files by feature",
+    "url": "https://github.com/vllm-project/aibrix/pull/3594"
+  },
+  {
     "id": "agentgateway/agentgateway#4079",
     "merged_at": "2026-10-21T22:16:26Z",
     "number": 4079,
