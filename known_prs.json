@@ -14,5 +14,6 @@
   "agentgateway/agentgateway#3786",
   "ClickHouse/ClickHouse#121645",
   "agentgateway/agentgateway#4079",
-  "vllm-project/aibrix#3594"
+  "vllm-project/aibrix#3594",
+  "agentgateway/agentgateway#4591"
 ]

@@ -1,5 +1,13 @@
 [
   {
+    "id": "agentgateway/agentgateway#4591",
+    "merged_at": "2026-11-30T18:13:47Z",
+    "number": 4591,
+    "repo": "agentgateway/agentgateway",
+    "title": "fix(client): report hostname and cause for DNS resolution failures",
+    "url": "https://github.com/agentgateway/agentgateway/pull/4591"
+  },
+  {
     "id": "vllm-project/aibrix#3594",
     "merged_at": "2026-11-25T07:19:41Z",
     "number": 3594,

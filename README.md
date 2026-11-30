@@ -14,19 +14,19 @@ Systems engineer working across distributed systems and AI infrastructure. Techn
 ## Open Source Contributions
 
 <!-- OSS-CONTRIBUTIONS:START -->
-### [vllm-project](https://github.com/vllm-project)
-
-- [vllm-project/aibrix#3594](https://github.com/vllm-project/aibrix/pull/3594) — [Misc] Group gateway test files by feature
-
 ### [agentgateway](https://github.com/agentgateway)
 
+- [agentgateway/agentgateway#4591](https://github.com/agentgateway/agentgateway/pull/4591) — fix(client): report hostname and cause for DNS resolution failures
 - [agentgateway/agentgateway#4079](https://github.com/agentgateway/agentgateway/pull/4079) — fix(mcp): distinguish authorization denials in logs
 - [agentgateway/agentgateway#3786](https://github.com/agentgateway/agentgateway/pull/3786) — Unexpected HTTP 406 when passing separate `Accept` header lines instead of comma-separated values to the MCP endpoint
 - [agentgateway/agentgateway#3763](https://github.com/agentgateway/agentgateway/pull/3763) — Allow Helm installations without creating RBAC resources
 - [agentgateway/agentgateway#3458](https://github.com/agentgateway/agentgateway/pull/3458) — perf(controller): cache TLS validation results
 - [agentgateway/agentgateway#3406](https://github.com/agentgateway/agentgateway/pull/3406) — feat: configure gateway bind address
 - [agentgateway/agentgateway#3177](https://github.com/agentgateway/agentgateway/pull/3177) — auth: classify backend authentication failures
-- [agentgateway/agentgateway#3128](https://github.com/agentgateway/agentgateway/pull/3128) — feat(api): expose custom provider override
+
+### [vllm-project](https://github.com/vllm-project)
+
+- [vllm-project/aibrix#3594](https://github.com/vllm-project/aibrix/pull/3594) — [Misc] Group gateway test files by feature
 
 ### [ClickHouse](https://github.com/ClickHouse)
 
